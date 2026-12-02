@@ -1,40 +1,64 @@
-# 🖤 @derHirte | Project & Brand Hub
+<p align="center">
+  <img src="docs/assets/header.svg" alt="derHirte: one hour of techno every week" width="100%">
+</p>
 
-> **One hour of techno every week.** Repositorio central de gestión y desarrollo para el proyecto personal y marca **derHirte** (Techno / Deep & Hypnotic).
+<p align="center"><b>One hour of techno every week.</b></p>
 
----
+The central repository for **derHirte**, a personal techno project and brand (deep and hypnotic techno). It holds the official website and the material behind it.
 
-## 🗂️ Estructura del Repositorio
-
-Este espacio actúa como el *hub* central de recursos, albergando tanto el desarrollo de la interfaz web como los materiales asociados al proyecto:
-
-* **`web/`**: Código fuente de la página web oficial (HTML5, CSS3 Grid/Flexbox y JavaScript nativo con cuentas atrás dinámicas y reproductores interactivos), junto con las carátulas e imágenes que usa.
-* **`assets/`** *(próximamente)*: Recursos gráficos, logotipos, carátulas de los episodios de *WeekCast* y elementos visuales de marca.
-* **`docs/`** *(próximamente)*: Documentación complementaria, notas de diseño o planificación de contenidos.
+**derHirte** is German for "the shepherd". The project explores underground techno and joins two passions: web design and programming, and club culture with its weekly sessions, the *WeekCasts*.
 
 ---
 
-## 🎧 Sobre el Proyecto
+## Repository layout
 
-**derHirte** ("El Pastor" en alemán) nace como un espacio creativo dedicado a la exploración sonora del underground techno, combinando la pasión por el diseño web y la programación con la energía de la cultura clubbing y las sesiones semanales (*WeekCasts*).
-
----
-
-## 🌐 Enlaces Oficiales
-
-* **YouTube:** [@derHirteMusic](https://www.youtube.com/@derHirteMusic)
-* **SoundCloud:** [derHirte on SoundCloud](https://on.soundcloud.com/kuNJIgo6ykCbDVeou8)
-* **Instagram:** [@derhirtemusic](https://www.instagram.com/derhirtemusic)
-* **TikTok:** [@derhirtemusic](https://www.tiktok.com/@derhirtemusic)
+| Path | Contents | Status |
+| --- | --- | --- |
+| `web/` | Official website source (HTML, CSS and JavaScript) with the artwork it uses | Live |
+| `assets/` | Logos, *WeekCast* cover art and brand visuals | Planned |
+| `docs/` | Design notes and content planning | Planned |
 
 ---
 
-## ⚙️ Tecnologías Utilizadas
+## Website
 
-* **HTML5** (Estructura y semántica web)
-* **CSS3** (Variables CSS, Flexbox, CSS Grid, diseño adaptativo y efectos visuales/3D)
-* **JavaScript** (Temporizadores de cuenta atrás en tiempo real y control dinámico del reproductor)
-* **Formspree** (Integración de formularios de contacto y booking)
+| Technology | Use |
+| --- | --- |
+| HTML5 | Semantic page structure |
+| CSS3 | Custom properties, Flexbox, Grid, responsive layout and 3D effects |
+| JavaScript | Live countdown timers and interactive players |
+| Formspree | Contact and booking forms |
+
+<details>
+<summary><b>Run the website locally</b></summary>
+
+The site is static: open `web/index.html` in a browser, or serve the folder with any static server.
+
+```powershell
+python -m http.server 8000 --directory web
+```
+
+</details>
 
 ---
-&copy; 2026 derHirte. Todos los derechos reservados.
+
+## Links
+
+| Platform | Profile |
+| --- | --- |
+| YouTube | [@derHirteMusic](https://www.youtube.com/@derHirteMusic) |
+| SoundCloud | [derHirte on SoundCloud](https://on.soundcloud.com/kuNJIgo6ykCbDVeou8) |
+| Instagram | [@derhirtemusic](https://www.instagram.com/derhirtemusic) |
+| TikTok | [@derhirtemusic](https://www.tiktok.com/@derhirtemusic) |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
+
+---
+
+&copy; 2026 derHirte. All rights reserved.
