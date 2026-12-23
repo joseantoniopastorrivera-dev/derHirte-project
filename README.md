@@ -4,9 +4,9 @@
 
 <p align="center"><b>One hour of techno every week.</b></p>
 
-The central repository for **derHirte**, a personal techno project and brand (deep and hypnotic techno). It holds the official website and the material behind it.
+This repository holds the official website of **derHirte**, a personal techno project and brand (deep and hypnotic techno), and the material behind it.
 
-**derHirte** is German for "the shepherd". The project explores underground techno and joins two passions: web design and programming, and club culture with its weekly sessions, the *WeekCasts*.
+**derHirte** is German for "the shepherd". The project combines web design and programming with underground techno, club culture and its weekly sessions, the *WeekCasts*.
 
 ---
 
